@@ -1,0 +1,29 @@
+# Build outputs
+build/
+out/
+cmake-build-*/
+
+# Compiled objects / binaries
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# IDEs
+.vscode/
+.idea/
+.vs/
+*.user
+*.suo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated demo output
+workspace.svg
